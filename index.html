@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoodMode</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    :root{
+      --bg: #eef2f6;
+      --card-bg: #ffffff;
+      --muted: #9aa6b2;
+      --accent: #7b90ff;
+      --radius: 14px;
+      --gap: 18px;
+    }
+
+    *{box-sizing: border-box}
+    body{
+      margin:0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg,var(--bg), #f7f9fb 60%);
+      color:#233;
+    }
+
+    .wrap{
+      width:100%;
+      max-width:1200px;
+      display:flex;
+      gap:var(--gap);
+      align-items:center;
+      justify-content:center;
+      flex-wrap:wrap;
+      padding:40px;
+    }
+
+    .card{
+      background:var(--card-bg);
+      border-radius:var(--radius);
+      padding:10px 10px;
+      min-width:140px;
+      max-width:220px;
+      height:96px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      box-shadow: 0 6px 18px rgba(28,40,80,0.06), inset 0 1px 0 rgba(255,255,255,0.6);
+      transition: transform .22s cubic-bezier(.2,.9,.25,1), box-shadow .22s;
+      cursor:default;
+    }
+
+    .card:hover{
+      transform: translateY(-6px);
+      box-shadow: 0 18px 38px rgba(28,40,80,0.12);
+    }
+
+    .emoji{
+      font-size:34px;
+      line-height:1;
+      filter: drop-shadow(0 6px 10px rgba(0,0,0,0.04));
+    }
+
+    @media (max-width:640px){
+      .wrap{padding:20px}
+      .card{min-width:100px;height:84px;padding:18px 20px}
+      .emoji{font-size:28px}
+    }
+
+    .caption{
+      width:100%;
+      text-align:center;
+      margin-top:18px;
+      color:var(--muted);
+      font-size:13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="food">
+    <h1>FOODMART</h1>
+    <input type="text" placeholder="search for more 20,00 products">
+    <p>For Support +252619473718</p>
+  </div>
+
+  <div class="lists">
+    <ul>
+      <li>Smooth</li>
+      <li>Blogs</li>
+      <li>Fish</li>
+      <li>Kids</li>
+      <li>Pages</li>
+      <li>Sale</li>
+      <li>Brand</li>
+    </ul>
+  </div>
+
+  <div class="all">
+    <div class="fresh">
+      <span>100% Natural</span>
+      <h1>Fresh Smoothie & Summer juice</h1>
+      <p>Lorem ipsum dolor sit amet consectetur <br> adipisicing elit. Fugit, autem.</p>
+      <button>Shop Now</button>
+    </div>
+    <div class="ohh">
+      <div class="img">
+        <div class="hhh">
+          <img src="https://i.pinimg.com/736x/97/77/c5/9777c5c1bbc6b209f543fdbd17fa7a70.jpg" alt="">
+        </div>
+      </div>
+      <div class="sawir">
+        <img src="https://i.pinimg.com/1200x/66/94/f8/6694f853a478f05148fb7a5c25c89602.jpg" alt="">
+        <img style="margin-top: 10px;" src="https://i.pinimg.com/736x/0a/3e/59/0a3e59918f76889b9a2feebab547ebd5.jpg" alt="">
+      </div>
+    </div>
+  </div>
+
+  <!--  -->
+  <div class="cat">
+    <h1>Category</h1>
+  </div>
+    <div class="wrap">
+      <div class="card"><div class="emoji">🥦</div></div>
+      <div class="card"><div class="emoji">🥖</div></div>
+      <div class="card"><div class="emoji">🥛</div></div>
+      <div class="card"><div class="emoji">🍷</div></div>
+      <div class="card"><div class="emoji">🍗</div></div>
+      <div class="card"><div class="emoji">🌿</div></div>
+    </div>
+<!--      -->
+  <div class="todo-container">
+    <h1>My To-Do List</h1>
+    <div class="input-group">
+      <input id="itemInput" type="text" placeholder="Add a new task...">
+      <button onclick="addItem()" id="btn">Add</button>
+      <ul id="li"></ul>
+    </div>
+  </div>
+  <script src="maun.js"></script>
+</body>
+</html>

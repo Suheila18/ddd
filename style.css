@@ -1,0 +1,189 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: rgb(246, 244, 244);
+}
+.food{
+    display: flex;
+    gap: 20px;
+    font-size: 10px;
+    justify-content: space-between;
+    padding: 0px 20px;
+   background-color: white;
+   padding: 12px;
+}
+.food h1{
+    color: orange;
+     margin-top: 5px;
+     font-size: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.food input{
+    width: 210px;
+   text-align: center;
+    margin-top: 5px;
+   
+}
+.food p{
+     font-size: 15px;
+     font-weight: bold;
+      margin-top: 5px;
+}
+
+/* sec2 */
+.lists ul{
+   display: flex;
+   list-style: none;
+   gap: 25px;
+   font-size: 20px;
+   background-color: white;
+   padding: 9px 20px;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   
+   margin-top: 25px;
+   
+}
+/* sec3 */
+.all{
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+    padding:  0px 70px;
+    margin-top: 30px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background-color:rgb(217, 234, 234);
+}
+.fresh{
+    margin-left: -40px;
+    margin-top:70px;
+  
+}
+.fresh span{
+    color: orange;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 17px;
+    font-weight: bold;
+}
+.fresh h1{
+    margin-top: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 18px;
+    margin-right:0px;
+}
+.fresh p {
+    margin-top: 10px;
+
+}
+.fresh button{
+     background-color: blue;
+    color: white;
+    border:  none;
+    padding:  6px 10px;
+    margin-top: 10px;
+    border-radius: 7px;
+}
+/* img */
+.ohh{
+    display: flex;
+    gap: 20px;
+}
+img{
+    width: 340px;
+    height: 240px;
+    border-radius: 5px;
+    /* margin-left: 40px; */
+    display: flex;
+}
+.sawir img{
+    display: flex;
+    /* margin-left: 90px; */
+    width: 170px;
+    height: 110px;
+    
+}
+/* category */
+.cat{
+    font-weight: bold;
+    font-family:  'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: 30px;
+    margin-top: 20px;
+    font-size: 10px;
+}
+
+.todo-container {
+background: #fff;
+padding: 30px;
+border-radius: 10px;
+box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+text-align: center;
+width: 350px;
+}
+h1 {
+margin-bottom: 20px;
+font-size: 24px;
+}
+.input-group {
+display: flex;
+justify-content: center;
+}
+input[type="text"] {
+flex: 1;
+padding: 10px;
+border: 1px solid #ccc;
+border-radius: 5px 0 0 5px;
+outline: none;
+}
+button {
+background-color: #28a745;
+color: #fff;
+border: none;
+padding: 10px 20px;
+border-radius: 0 5px 5px 0;
+cursor: pointer;
+transition: background-color 0.3s ease;
+}
+button:hover {
+background-color: #218838;
+}
+/* to do list */
+ 
+    .todo-container {
+      background: #fff;
+      margin-left: 350px;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      text-align: center;
+      width: 350px;
+    }
+    h1 {
+      margin-bottom: 20px;
+      font-size: 24px;
+    }
+    .input-group {
+      display: flex;
+      justify-content: center;
+    }
+    input[type="text"] {
+      flex: 1;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px 0 0 5px;
+      outline: none;
+    }
+    button {
+      background-color: #28a745;
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 0 5px 5px 0;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    button:hover {
+      background-color: #218838;
+    }
